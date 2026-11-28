@@ -1,0 +1,12 @@
+PrimeFix Electrical website template
+Copyright (c) 2026 Creig Boyd Jr., TheHandyDev (https://thehandydev.com)
+
+You may use this template for personal or commercial client work.
+Attribution is not required.
+
+The included photographs are AI-generated placeholders. They carry no model
+or property release, so replace them with images you have the rights to before
+using the site for a real business. The fonts are free under the SIL Open Font
+License.
+
+THE TEMPLATE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

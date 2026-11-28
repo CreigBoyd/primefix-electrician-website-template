@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a visit | PrimeFix Electrical Solutions, Austin</title>
+  <meta name="description" content="Book a licensed Austin electrician. Call 24/7 on (512) 555-0184 or send a request and we’ll reply within one business hour.">
+  <meta name="theme-color" content="#e7e8e3">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Book a visit | PrimeFix Electrical Solutions, Austin">
+  <meta property="og:description" content="Book a licensed Austin electrician. Call 24/7 on (512) 555-0184 or send a request and we’ll reply within one business hour.">
+  <meta property="og:image" content="assets/img/hero.jpg">
+  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="topline">
+    <div class="wrap">
+      <p>Power out or something sparking? <a href="tel:+15125550184">Call (512) 555-0184</a>, day or night.</p>
+      <p class="topline__license">Texas electrical contractor license EC-118402</p>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><svg viewBox="0 0 34 34" aria-hidden="true" focusable="false"><rect width="34" height="34" rx="6" fill="#1D2023"/><rect x="11.5" y="5" width="11" height="24" rx="2" fill="#E7E8E3"/><rect x="13.5" y="8" width="7" height="10" rx="1.5" fill="#E2661D"/></svg><span class="brand__name">PrimeFix<small>Electrical Solutions, Austin</small></span></a>
+      <nav class="nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="services.html#prices">Prices</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--live header__call" href="tel:+15125550184"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6.6 3.5h3l1.5 3.9-2 1.4a12 12 0 0 0 6.1 6.1l1.4-2 3.9 1.5v3a2 2 0 0 1-2.1 2A16.6 16.6 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1Z"/></svg> (512) 555-0184</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2.2" d="M4 7h16M4 12h16M4 17h16"/></svg> Menu</button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Main">
+      <ul class="wrap">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="services.html#prices">Prices</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a href="tel:+15125550184">Call (512) 555-0184</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <ol class="crumbs"><li><a href="index.html">Home</a></li><li aria-current="page">Contact</li></ol>
+        <h1>Tell us what it’s doing</h1>
+        <p class="lead">Send the form and we’ll reply within one business hour with a time and the name of your electrician. If it’s urgent, call: a licensed electrician answers 24 hours a day.</p>
+      </div>
+    </section>
+
+    <section class="section" id="form">
+      <div class="wrap split">
+        <form class="form" id="contactForm" action="contact.php" method="post" novalidate aria-labelledby="form-title">
+          <h2 id="form-title">Request a visit</h2>
+          <p class="muted">All fields except the description are needed to send the right electrician.</p>
+          <div class="form__row">
+            <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" maxlength="80" required></div>
+            <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40" required></div>
+          </div>
+          <div class="form__row">
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="160" required></div>
+            <div class="field"><label for="zip">ZIP code</label><input id="zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="\d{5}" required></div>
+          </div>
+          <div class="form__row">
+            <div class="field">
+              <label for="service">What’s the job?</label>
+              <select id="service" name="service" required>
+                <option value="">Choose one</option>
+                <option value="emergency">Emergency or dead circuit</option>
+                <option value="panel">Panel or service upgrade</option>
+                <option value="ev">EV charger install</option>
+                <option value="lighting">Lighting</option>
+                <option value="smart">Smart home</option>
+                <option value="commercial">Commercial electrical</option>
+                <option value="plan">Power Care plan</option>
+                <option value="other">Something else</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="timing">How soon?</label>
+              <select id="timing" name="timing">
+                <option value="next">Next available</option>
+                <option value="today">Today if possible</option>
+                <option value="scheduled">A specific date: call me</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">What’s happening? <span class="hint">(optional)</span></label>
+            <textarea id="message" name="message" rows="5" maxlength="4000" aria-describedby="message-hint"></textarea>
+            <p class="hint" id="message-hint">For example: the breaker trips when the dryer runs, the panel is in the garage, the house was built in 1978.</p>
+          </div>
+          <div class="consent">
+            <input id="consent" type="checkbox" name="consent" value="yes" required>
+            <label for="consent">You can contact me about this request. We don’t sell your details or add you to a mailing list.</label>
+          </div>
+          <div class="trap" aria-hidden="true"><label for="company">Leave this empty</label><input id="company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
+          <div class="actions"><button class="btn btn--live" type="submit">Send request</button></div>
+          <p class="muted small">We never ask for payment details online.</p>
+        </form>
+
+        <aside class="aside" aria-label="Other ways to reach us">
+          <div class="urgent">
+            <h2>Burning smell or sparks?</h2>
+            <p>Don’t fill in a form. Leave the area, call 911 if there’s fire or smoke, then call us.</p>
+            <a href="tel:+15125550184">(512) 555-0184</a>
+          </div>
+          <div>
+            <h2>Office hours</h2>
+            <dl class="hours">
+              <div data-day="1"><dt>Monday</dt><dd>7:30am to 6pm</dd></div>
+              <div data-day="2"><dt>Tuesday</dt><dd>7:30am to 6pm</dd></div>
+              <div data-day="3"><dt>Wednesday</dt><dd>7:30am to 6pm</dd></div>
+              <div data-day="4"><dt>Thursday</dt><dd>7:30am to 6pm</dd></div>
+              <div data-day="5"><dt>Friday</dt><dd>7:30am to 6pm</dd></div>
+              <div data-day="6"><dt>Saturday</dt><dd>8am to 4pm</dd></div>
+              <div data-day="0"><dt>Sunday</dt><dd>Emergencies only</dd></div>
+            </dl>
+            <p class="muted small mt-s">The emergency line is answered around the clock, every day.</p>
+          </div>
+          <div>
+            <h2>Find us</h2>
+            <dl class="details">
+              <div><dt>Call or text</dt><dd><a href="tel:+15125550184">(512) 555-0184</a></dd></div>
+              <div><dt>Email</dt><dd><a href="mailto:hello@primefixelectrical.com">hello@primefixelectrical.com</a></dd></div>
+              <div><dt>Office and workshop</dt><dd>2408 E Cesar Chavez St, Austin, TX 78702</dd></div>
+              <div><dt>License</dt><dd>Texas electrical contractor EC-118402</dd></div>
+            </dl>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section band" aria-labelledby="next-title">
+      <div class="wrap">
+        <div class="head"><h2 id="next-title">What happens after you send it</h2></div>
+        <ol class="steps steps--three">
+          <li><h3>We call you back</h3><p>Within one business hour, or straight away if it’s an emergency. You’ll talk to someone who can answer technical questions.</p></li>
+          <li><h3>We book a real window</h3><p>A two-hour arrival window, and a text with your electrician’s name and photo when they’re on the way.</p></li>
+          <li><h3>You approve the price</h3><p>We test, explain and write down one fixed price. Work starts only when you say yes.</p></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div class="footer__about">
+          <a class="brand" href="index.html"><svg viewBox="0 0 34 34" aria-hidden="true" focusable="false"><rect width="34" height="34" rx="6" fill="#1D2023"/><rect x="11.5" y="5" width="11" height="24" rx="2" fill="#E7E8E3"/><rect x="13.5" y="8" width="7" height="10" rx="1.5" fill="#E2661D"/></svg><span class="brand__name">PrimeFix<small>Electrical Solutions, Austin</small></span></a>
+          <p>Licensed Austin electricians since 2011. We find the fault, fix the reason it happened, and label the panel before we leave.</p>
+        </div>
+        <div>
+          <h2>Services</h2>
+          <ul>
+            <li><a href="services.html#emergency">Emergency repairs</a></li>
+            <li><a href="services.html#panels">Panels and rewires</a></li>
+            <li><a href="services.html#ev">EV chargers</a></li>
+            <li><a href="services.html#lighting">Lighting</a></li>
+            <li><a href="services.html#smart">Smart home</a></li>
+            <li><a href="services.html#commercial">Commercial</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="index.html#work">Recent work</a></li>
+            <li><a href="index.html#plans">Power Care plans</a></li>
+            <li><a href="services.html#estimate">Cost estimator</a></li>
+            <li><a href="index.html#faq">Questions</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Get in touch</h2>
+          <ul>
+            <li><a href="tel:+15125550184">(512) 555-0184</a>, 24/7</li>
+            <li><a href="mailto:hello@primefixelectrical.com">hello@primefixelectrical.com</a></li>
+            <li>2408 E Cesar Chavez St<br>Austin, TX 78702</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__base">
+        <p>&copy; <span data-year>2026</span> PrimeFix Electrical Solutions. Texas electrical contractor license EC-118402.</p>
+        <p>$2M insured. 12-year warranty on our labor.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="callbar">
+    <a class="btn btn--on-dark" href="tel:+15125550184"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6.6 3.5h3l1.5 3.9-2 1.4a12 12 0 0 0 6.1 6.1l1.4-2 3.9 1.5v3a2 2 0 0 1-2.1 2A16.6 16.6 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1Z"/></svg> Call now</a>
+    <a class="btn btn--live" href="contact.html">Book a visit</a>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
