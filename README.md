@@ -13,7 +13,7 @@
 **Free** for your own business or for client work, no attribution required.
 
 > [!TIP]
-> **Want more?** The [premium templates at thehandydev.com](https://thehandydev.com/premium-templates/) go further: **Molten** lets a welding shop's customers price their own job and get a mobile-rig arrival time from their location, with a WebGL liquid-metal hero and five colour themes. Try every demo live before you buy.
+> **Want more?** The [premium templates at thehandydev.com](https://thehandydev.com/premium-templates/) go further: **Electric Grid** is a high-voltage React and Vite site for electricians, with live electric arcs behind every page, six project case studies and five colour presets. **Molten** lets a welding shop's customers price their own job and get a mobile-rig arrival time from their location, with a WebGL liquid-metal hero and five colour themes. Try every demo live before you buy.
 
 ---
 
@@ -238,6 +238,7 @@ License (in `assets/fonts/`).
 
 | Template | For | What makes it different |
 | --- | --- | --- |
+| [Electric Grid](https://thehandydev.com/premium-templates/#electric-grid) | Electricians & energy | React + Vite site with live electric arcs behind every page, six project case studies, circuit contact form, 5 colour presets ([showcase](https://github.com/CreigBoyd/electric-grid-electrician-website-template)) |
 | [Molten](https://thehandydev.com/premium-templates/#molten) | Welding & fabrication | Instant price estimator with job tickets, rig ETA from the visitor's location, audience switcher, Weld Lab tools, 5 colour themes |
 | [Fire Forged](https://thehandydev.com/premium-templates/#fire-forged) | Agencies & studios | Dark scroll-driven portfolio with a burning-brick hero and a contact form that burns away |
 | [Kitchen Table Fix](https://thehandydev.com/premium-templates/#kitchen-table-fix) | Renovation & joinery | A one-page site that opens like a film title |
